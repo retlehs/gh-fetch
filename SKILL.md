@@ -5,6 +5,8 @@ description: Use the GitHub CLI to fetch content from GitHub URLs instead of web
 
 # GitHub URL Handling
 
+> **Deprecated:** this skill is no longer maintained. The GitHub CLI ships its own agent skill, which the user can install with `gh skill install cli/cli gh`. The instructions below still work.
+
 When the user shares a GitHub URL (issue, PR, repo, discussion, etc.), always use the `gh` CLI to fetch its content rather than web fetching or browsing.
 
 Parse the owner, repo, and number from the URL, then use the appropriate command:
